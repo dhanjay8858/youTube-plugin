@@ -1,0 +1,22 @@
+# Environment Variables (Secrets)
+.env
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vector DB index cache (optional, if you don't want local indexes pushed)
+faiss_index/
